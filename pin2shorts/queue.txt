@@ -1,11 +1,4 @@
 # one Pinterest link per line
-https://www.pinterest.com/pin/666040232440306940/
-https://www.pinterest.com/pin/992621574143719508/
-https://www.pinterest.com/pin/1046383294703033565/
-https://www.pinterest.com/pin/1060949624737097858/
-https://www.pinterest.com/pin/920352873876722581/
-https://www.pinterest.com/pin/814799757632002722/
-https://www.pinterest.com/pin/1048705463251294514/
 https://www.pinterest.com/pin/73042825200201044/
 https://www.pinterest.com/pin/1071645673853078960/
 https://www.pinterest.com/pin/831617887497876349/
@@ -2367,3 +2360,14 @@ https://www.pinterest.com/pin/e1_AfqPShxCMXfpaF8qwCEXOy4E1ueRbDagvwTlAatJtgsqhy4
 https://www.pinterest.com/pin/e1_AfqPShw8KAYC4XKkwVwR0vdL3nxhdOh75Q8J19IW5ynSJiDyZwDv/
 https://www.pinterest.com/pin/e1_AfqPShwAGRG651FRrtKQn_fy5w5xrTTq72VLsQSTKzyR-VU6nk7ZKA/
 https://www.pinterest.com/pin/e1_AfqPShyrvWlyHz0iQyB5Bidp5FG3QUF2T_Nw-WEHhmDbGcwVh6mT/
+https://www.pinterest.com/pin/e1_AfqPShw3on6_SxByE-YXu31a0csWC0cXAtdp3PhKOkq9b_HwP-6j/
+https://www.pinterest.com/pin/e1_AfqPShwty3RLvdE4-ofMOheew5S_MhBoK2jGMVD6j6CmTkk1koxb/
+https://www.pinterest.com/pin/e1_AfqPShzeG7ujDB0opNWwkmx6PjLkxrD_cnjeWK5Pk6wsbqm5URw3OQ/
+https://www.pinterest.com/pin/e1_AfqPShwrxkTTKOCxv5_URZyVgPvVnFUzLt-cjdSdNvBc7QCwP4CU/
+https://www.pinterest.com/pin/e1_AfqPShxauswY9vigF0Z6xoYlDWcHEq7DjOa3sAALnOlj4auTN2ZQMw/
+https://www.pinterest.com/pin/e1_AfqPShxsfnpsnNX7SNFnCNKcLiPWZ-MhFg7O6oQW7uvYqJ_C-U85/
+https://www.pinterest.com/pin/e1_AfqPShzuSm3c8OkX85st9JTK-X0UHXBxPLpqmvC76n6X4XxsqnMSrw/
+https://www.pinterest.com/pin/e1_AfqPShwGMy2VXTxFZ7dsGv5d5gAw6wi_bayNJgnTbsOOLUXgelkKGA/
+https://www.pinterest.com/pin/e1_AfqPShxn7fBmap4NVOUanYbVZ9BBOxeqwaDRFouvxprX3FMfp8Nzwg/
+https://www.pinterest.com/pin/e1_AfqPShxNmB_bEp8kTwz2OYgPd-a18xGSokr5XKKzmEshVYZ4d7wM/
+https://www.pinterest.com/pin/e1_AfqPShx3G7W74ZVZq9spMO9kMrxL0BviQlwjF2OHC_5fM-Dr5x0K/
