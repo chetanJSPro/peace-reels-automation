@@ -1,6 +1,4 @@
 # one Pinterest link per line
-https://www.pinterest.com/pin/2885187258812668/
-https://www.pinterest.com/pin/85075880457481960/
 https://www.pinterest.com/pin/764908318005442825/
 https://www.pinterest.com/pin/5911043262798987/
 https://www.pinterest.com/pin/16325617397652087/
@@ -2458,3 +2456,6 @@ https://www.pinterest.com/pin/e1_AfqPShyLH_qjXpVWtQ0-v_ETxd1f6bG19YFXQWuA1SPV1eR
 https://www.pinterest.com/pin/e1_AfqPShzwzqdE13nRp0t9c7eg9S9Iw1UFRfi6UzZ3qPGGdJediLlSgQ/
 https://www.pinterest.com/pin/e1_AfqPShyYPiCUvjdZIhcjdfYYTsGQ7h0amkdUTwCVZeNgCNs9CiqdnQ/
 https://www.pinterest.com/pin/e1_AfqPShwCwJawjiKqArCF4T6YiGQvpzNGqIZ1CcyVVVksfZFQh3mj0Q/
+https://www.pinterest.com/pin/e1_AfqPShya67sXIEAd0g15omS79BViU_Eti4TVySoX5FW7OpZjbmey/
+https://www.pinterest.com/pin/e1_AfqPShw_ssVja6Fki1J9eqvo4vZdJzthJfPu7StreNNAgoxEYnbyDw/
+https://www.pinterest.com/pin/e1_AfqPShwWGV77-bZ9aTfUVxowsq0iKGmYMlovhoEnPKzFd-2vQTOXtg/
